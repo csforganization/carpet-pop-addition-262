@@ -1,0 +1,7 @@
+{
+  "carpet-pop.msg.scale.set": "已将你的缩放设置为 %s（minecraft:scale 基础值）。",
+  "carpet-pop.msg.scale.query": "当前缩放：基础值 %s，实际值 %s。",
+  "carpet-pop.msg.scale.disabled": "该指令已被服务器关闭（carpet 规则 scaleCommand 为 false）。",
+  "carpet-pop.msg.scale.no_attribute": "该实体没有 minecraft:scale 属性。",
+  "carpet-pop.msg.scale.usage": "用法：/scale <0.1|0.5|1.0> 改变自己的体型，/scale query 查看当前数值。"
+}

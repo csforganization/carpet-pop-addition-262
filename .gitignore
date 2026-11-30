@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Loom dev 运行目录（runServer / runClient 生成，含测试世界与日志）
+run/
+
+# 本地手动放置的上游依赖 jar（构建改为从 Modrinth Maven 解析，无需该目录）
+libs/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 本地环境文件
+env.sh
+*.log

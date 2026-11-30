@@ -1,0 +1,7 @@
+{
+  "carpet-pop.msg.scale.set": "Your scale has been set to %s (minecraft:scale base value).",
+  "carpet-pop.msg.scale.query": "Current scale: base %s, effective %s.",
+  "carpet-pop.msg.scale.disabled": "The /scale command is disabled on this server (carpet rule scaleCommand is false).",
+  "carpet-pop.msg.scale.no_attribute": "This entity has no minecraft:scale attribute.",
+  "carpet-pop.msg.scale.usage": "Usage: /scale <0.1|0.5|1.0> to change your own size, or /scale query to see the current value."
+}

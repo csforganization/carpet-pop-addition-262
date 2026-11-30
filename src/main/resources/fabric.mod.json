@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "carpet-pop",
+  "version": "${version}",
+  "name": "Carpet Pop",
+  "description": "Carpet 拓展：可合成 / 可挖掘的末地传送门框架，可拆除的末地传送门方块，以及面向所有玩家的 /scale 缩放指令。",
+  "authors": [
+    "carpet-pop"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/carpet-pop/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "carpetpop.CarpetPopMod"
+    ]
+  },
+  "mixins": [
+    "carpet-pop.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "carpet": ">=26.2",
+    "fabric-api": "*"
+  },
+  "custom": {
+    "modmenu:parent": "carpet"
+  }
+}
