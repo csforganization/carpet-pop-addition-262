@@ -58,6 +58,22 @@ gradlew.bat build        # Windows
 ./gradlew runClient    # 开发客户端
 ```
 
+## 持续集成
+
+`docs/ci/build.yml` 是 GitHub Actions 构建工作流模板（JDK 25 + Gradle 9.5.1，构建并上传 jar）。
+当前仓库的 GitHub 授权缺少 `workflow` scope，无法通过命令行推送 `.github/workflows/`，因此以模板形式放在 `docs/ci/`。
+
+启用方式（二选一）：
+
+```sh
+# 1) 刷新授权后由本地推送
+gh auth refresh -s workflow
+mkdir -p .github/workflows && cp docs/ci/build.yml .github/workflows/build.yml
+git add .github/workflows/build.yml && git commit -m "ci: 启用构建工作流" && git push
+```
+
+2) 在 GitHub 网页端新建文件 `.github/workflows/build.yml`，内容复制 `docs/ci/build.yml`。
+
 ## 移植说明（26.3 → 26.2）
 
 源码由原 jar 反编译后重新实现为独立 Gradle 工程，不是简单改版本号：
